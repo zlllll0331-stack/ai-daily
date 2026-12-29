@@ -1,5 +1,51 @@
 {
   "date": "2026-12-30",
-  "count": 0,
-  "items": []
+  "count": 6,
+  "items": [
+    {
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "source": "TheRobotReport",
+      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
+      "published": "2026-12-18T20:44:04",
+      "score": 20,
+      "keywords": [
+        "Boston Dynamics",
+        "Atlas",
+        "robot"
+      ],
+      "cn_title": "波士顿动力Atlas试点后目标提速两倍",
+      "cn_summary": "Atlas在现代工厂完成98%零件排序，但速度慢一倍且需人工协助，公司拟提速两倍。"
+    },
+    {
+      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+      "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+      "source": "TheRobotReport",
+      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue appeared first on The Robot Report .",
+      "published": "2026-12-16T23:35:43",
+      "score": 18,
+      "keywords": [
+        "Agility",
+        "robot",
+        "robotics",
+        "AGI"
+      ],
+      "cn_title": "Agility Robotics预计2026年支出1.83亿美元",
+      "cn_summary": "Agility Robotics 2026年签下8个客户设施部署，但预计营收“微乎其微”。"
+    },
+    {
+      "title": "Human delivery drivers are showing Spot the way",
+      "link": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+      "source": "TheRobotReport",
+      "summary": "Nearly a decade after its first delivery experiments, Boston Dynamics is working with Veho to tackle the technical and economic challenges of last-mile delivery. The post Human delivery drivers are showing Spot the way appeared first on The Robot Report .",
+      "published": "2026-12-15T21:08:36",
+      "score": 13,
+      "keywords": [
+        "Boston Dynamics",
+        "robot"
+      ],
+      "cn_title": "人类配送员为Spot机器人引路",
+      "cn_summary": "波士顿动力与Veho合作，探索Spot参与最后一公里配送的技术与经济可行性。"
+    }
+  ]
 }
