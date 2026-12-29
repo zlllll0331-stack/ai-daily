@@ -1,45 +1,5 @@
 {
   "date": "2026-12-30",
-  "count": 6,
-  "items": [
-    {
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "source": "TheRobotReport",
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
-      "published": "2026-12-18T20:44:04",
-      "score": 20,
-      "keywords": [
-        "Boston Dynamics",
-        "Atlas",
-        "robot"
-      ]
-    },
-    {
-      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-      "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-      "source": "TheRobotReport",
-      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue appeared first on The Robot Report .",
-      "published": "2026-12-16T23:35:43",
-      "score": 18,
-      "keywords": [
-        "Agility",
-        "robot",
-        "robotics",
-        "AGI"
-      ]
-    },
-    {
-      "title": "Human delivery drivers are showing Spot the way",
-      "link": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
-      "source": "TheRobotReport",
-      "summary": "Nearly a decade after its first delivery experiments, Boston Dynamics is working with Veho to tackle the technical and economic challenges of last-mile delivery. The post Human delivery drivers are showing Spot the way appeared first on The Robot Report .",
-      "published": "2026-12-15T21:08:36",
-      "score": 13,
-      "keywords": [
-        "Boston Dynamics",
-        "robot"
-      ]
-    }
-  ]
+  "count": 0,
+  "items": []
 }
