@@ -15,7 +15,7 @@
         "robot"
       ],
       "cn_title": "波士顿动力Atlas试点后目标提速2倍",
-      "cn_summary": "Atlas在现代汽车佐治亚工厂零件排序完成率达98%，但速度慢一倍且需人工协助，公司计划将速度提升至2倍。",
+      "cn_summary": "Atlas在现代汽车佐治亚工厂零件排序完成率达98%，但速度慢一倍且需人工协助，公司目标将速度提升2倍。",
       "cn_cat": "技术"
     },
     {
@@ -31,7 +31,7 @@
         "robotics"
       ],
       "cn_title": "2026年10笔机器人融资均超10亿美元",
-      "cn_summary": "Waymo、Zipline、Physical Intelligence、NEURA Robotics等10笔机器人融资单笔均超10亿美元，资本热度持续攀升。",
+      "cn_summary": "Waymo、Zipline、Physical Intelligence、NEURA Robotics等10笔年度最大机器人融资单笔均超10亿美元，资本热度持续攀升。",
       "cn_cat": "融资"
     },
     {
@@ -48,7 +48,7 @@
         "AGI"
       ],
       "cn_title": "Agility Robotics预计2026年支出1.83亿美元",
-      "cn_summary": "Agility Robotics 2026年签下8个客户设施部署，5个在10月投资者日后落地，但预计支出1.83亿美元、收入可忽略。",
+      "cn_summary": "Agility Robotics 2026年签下8个客户设施部署（10月投资者日后新增5个），但预计支出1.83亿美元、收入可忽略不计。",
       "cn_cat": "行业"
     },
     {
@@ -63,8 +63,8 @@
         "robot",
         "robotics"
       ],
-      "cn_title": "小鹏CEO称人形机器人利润或超汽车",
-      "cn_summary": "小鹏创始人何小鹏预计，公司人形机器人业务将在三到四年内产生比汽车业务更高的利润。",
+      "cn_title": "小鹏CEO：人形机器人利润或超汽车",
+      "cn_summary": "小鹏创始人何小鹏称，预计三到四年内人形机器人业务利润将超过汽车业务，凸显车企押注具身智能的商业逻辑。",
       "cn_cat": "行业"
     }
   ]
