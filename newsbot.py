@@ -137,7 +137,7 @@ def run():
             lines.append('%d.【%s】%s\n%s [%s]' % (i+1, cat, t, s, it['source']))
         body = '\n'.join(lines)
         req = urllib.request.Request('https://ntfy.sh/' + TOPIC, data=body.encode('utf-8'),
-            headers={'Title': 'AI Daily %s · %d条' % (digest['date'], len(picked)),
+                        headers={'Title': 'AI Daily %s (%d items)' % (digest['date'], len(picked)),
                      'Priority': 'high', 'Tags': 'robot,ai'})
         try:
             urllib.request.urlopen(req, timeout=15)
