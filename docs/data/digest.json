@@ -1,71 +1,52 @@
 {
-  "date": "2026-12-30",
-  "count": 8,
+  "date": "2026-12-31",
+  "count": 3,
   "items": [
     {
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "source": "TheRobotReport",
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
-      "published": "2026-12-18T20:44:04",
-      "score": 20,
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "link": "https://www.qbitai.com/2026/12/520116.html",
+      "source": "量子位",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "published": "2026-12-30T10:13:28",
+      "score": 12,
       "keywords": [
-        "Boston Dynamics",
-        "Atlas",
-        "robot"
+        "人形机器人",
+        "机器人"
       ],
-      "cn_title": "波士顿动力Atlas试点后目标提速2倍",
-      "cn_summary": "Atlas在现代汽车佐治亚工厂零件排序完成率达98%，但速度慢一倍且需人工协助，公司目标将速度提升2倍。",
+      "cn_title": "元点机器人5000台人形机器人量产交付",
+      "cn_summary": "12月29日，乐享科技旗下元点机器人在苏州完成M1人形机器人5000台量产下线交付，成为全球首个消费级人形机器人量产工厂，标志消费级人形机器人进入规模化交付阶段。",
+      "cn_cat": "产品"
+    },
+    {
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "link": "https://www.qbitai.com/2026/12/520099.html",
+      "source": "量子位",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "published": "2026-12-30T07:52:09",
+      "score": 12,
+      "keywords": [
+        "机器人",
+        "robot",
+        "robotics"
+      ],
+      "cn_title": "小米发布Xiaomi-Robotics-2通用机器人基座模型",
+      "cn_summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2，推动机器人从演示走向真实场景落地。",
       "cn_cat": "技术"
     },
     {
-      "title": "10 robotics funding deals worth more than $1B in 2026",
-      "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
       "source": "TheRobotReport",
-      "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion. The post 10 robotics funding deals worth more than $1B in 2026 appeared first on The Robot Report .",
-      "published": "2026-12-29T22:19:22",
-      "score": 18,
+      "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .",
+      "published": "2026-12-30T21:19:04",
+      "score": 8,
       "keywords": [
-        "Physical Intelligence",
         "robot",
         "robotics"
       ],
-      "cn_title": "2026年10笔机器人融资均超10亿美元",
-      "cn_summary": "Waymo、Zipline、Physical Intelligence、NEURA Robotics等10笔年度最大机器人融资单笔均超10亿美元，资本热度持续攀升。",
-      "cn_cat": "融资"
-    },
-    {
-      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-      "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-      "source": "TheRobotReport",
-      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue appeared first on The Robot Report .",
-      "published": "2026-12-16T23:35:43",
-      "score": 18,
-      "keywords": [
-        "Agility",
-        "robot",
-        "robotics",
-        "AGI"
-      ],
-      "cn_title": "Agility Robotics预计2026年支出1.83亿美元",
-      "cn_summary": "Agility Robotics 2026年签下8个客户设施部署（10月投资者日后新增5个），但预计支出1.83亿美元、收入可忽略不计。",
-      "cn_cat": "行业"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch-AI",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "published": "2026-12-29T20:15:00",
-      "score": 16,
-      "keywords": [
-        "humanoid",
-        "robot",
-        "robotics"
-      ],
-      "cn_title": "小鹏CEO：人形机器人利润或超汽车",
-      "cn_summary": "小鹏创始人何小鹏称，预计三到四年内人形机器人业务利润将超过汽车业务，凸显车企押注具身智能的商业逻辑。",
-      "cn_cat": "行业"
+      "cn_title": "Anyware Robotics推出物理AI部署引擎",
+      "cn_summary": "Anyware Robotics将基础模型与Instinct记忆、Pixmo机器人结合，把90%的AI演示成功率提升至99.9%的工业级可靠性，解决物理AI从演示到量产部署的落地难题。",
+      "cn_cat": "技术"
     }
   ]
 }
