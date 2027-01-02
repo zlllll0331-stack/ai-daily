@@ -1,140 +1,16 @@
 {
-  "date": "2027-01-01",
-  "count": 9,
+  "date": "2027-01-02",
+  "count": 1,
   "items": [
     {
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "cn_title": "波士顿动力Atlas试点后目标提速2倍",
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
-      "cn_summary": "波士顿动力人形机器人Atlas在韩国现代汽车美国佐治亚州工厂完成零部件排序试点，任务完成率达98%，但运行速度比人工慢一倍，且部分环节仍需人工协助。公司据此提出将速度提升至当前两倍的目标，以推进Atlas在汽车制造产线的实际部署。",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "cn_title": "百曜科技发布生命科学智能体Halo",
+      "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "cn_summary": "百曜科技发布RSI生命科学研发智能体Halo，宣称在两项国际榜单上达到SOTA。其内测特别版CellAura面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测。",
       "cn_cat": "产品",
-      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "source": "TheRobotReport",
-      "published": "2026-12-18T20:44:04",
-      "score": 22,
-      "keywords": [
-        "Boston Dynamics",
-        "Atlas",
-        "robot"
-      ]
-    },
-    {
-      "title": "10 robotics funding deals worth more than $1B in 2026",
-      "cn_title": "2026年10笔机器人融资均超10亿美元",
-      "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion. The post 10 robotics funding deals worth more than $1B in 2026 appeared first on The Robot Report .",
-      "cn_summary": "The Robot Report盘点2026年机器人领域10笔最大融资交易，每笔金额均超过10亿美元，涉及Waymo、Zipline、Physical Intelligence、NEURA Robotics等公司，覆盖自动驾驶、无人机物流、具身智能基础模型与人形机器人等方向，显示资本对机器人赛道的持续高强度投入。",
-      "cn_cat": "融资",
-      "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
-      "source": "TheRobotReport",
-      "published": "2026-12-29T22:19:22",
-      "score": 19,
-      "keywords": [
-        "Physical Intelligence",
-        "robot",
-        "robotics"
-      ]
-    },
-    {
-      "title": "10 most popular robotics stories of 2026",
-      "cn_title": "2026年机器人领域十大最热新闻",
-      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
-      "cn_summary": "The Robot Report发布2026年阅读量最高的10篇机器人报道，内容涵盖重大并购交易、人形机器人技术进展等主题，反映行业全年关注焦点集中在整合并购与人形机器人商业化落地两条主线。",
-      "cn_cat": "行业",
-      "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
-      "source": "TheRobotReport",
-      "published": "2026-12-28T20:03:10",
-      "score": 18,
-      "keywords": [
-        "humanoid",
-        "robot",
-        "robotics"
-      ]
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "cn_title": "小鹏CEO：人形机器人利润或超汽车",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "cn_summary": "小鹏汽车创始人兼CEO何小鹏对TechCrunch表示，预计公司人形机器人业务将在三到四年内产生的利润超过汽车业务。这一判断将人形机器人定位为小鹏未来的核心利润来源，而非汽车业务的附属延伸。",
-      "cn_cat": "行业",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch-AI",
-      "published": "2026-12-29T20:15:00",
-      "score": 18,
-      "keywords": [
-        "humanoid",
-        "robot",
-        "robotics"
-      ]
-    },
-    {
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "cn_title": "小米发布通用机器人基座模型Robotics-2",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "cn_summary": "12月30日，小米发布Xiaomi-Robotics-2，称其为国内首个面向真实场景“开箱即用”的通用机器人基座模型，目标是让机器人在真实环境中无需专门适配即可执行任务，推动通用机器人从实验室走向实际应用。",
-      "cn_cat": "技术",
-      "link": "https://www.qbitai.com/2026/12/520099.html",
+      "link": "https://www.qbitai.com/2026/12/520306.html",
       "source": "量子位",
-      "published": "2026-12-30T07:52:09",
-      "score": 15,
-      "keywords": [
-        "机器人",
-        "robot",
-        "robotics"
-      ]
-    },
-    {
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "cn_title": "元点机器人5000台人形机器人量产交付",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "cn_summary": "12月29日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，称达成全球首个消费级人形机器人5000台量产交付，并首次对外开放消费级人形机器人量产工厂，标志消费级人形机器人进入规模化生产阶段。",
-      "cn_cat": "产品",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "source": "量子位",
-      "published": "2026-12-30T10:13:28",
-      "score": 13,
-      "keywords": [
-        "人形机器人",
-        "机器人"
-      ]
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "cn_title": "英伟达2023年以来最大初创投资盘点",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "cn_summary": "TechCrunch梳理英伟达自2023年以来的初创企业投资，该公司已向100多家AI初创公司注资，覆盖AI实验室、机器人等方向，文章列出其中金额最大的几笔投资，显示英伟达正以资本方式扩展AI与机器人生态影响力。",
-      "cn_cat": "融资",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch-AI",
-      "published": "2026-12-29T16:05:00",
-      "score": 11,
-      "keywords": [
-        "Nvidia",
-        "robot"
-      ]
-    },
-    {
-      "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
-      "cn_title": "手机国补退出部分机型降价；苹果接受三星内存涨价",
-      "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "cn_summary": "爱范儿早报要点：手机国补退出后部分机型降价千元；曝苹果接受三星内存涨价30%；国际航协新规限制携带两个充电宝；飞书CEO谢欣转岗并继续兼任首席顾问；腾讯新年全员信称每个成熟业务都应成为新的创业阵地；英伟达公布CES 2027日程，将与SpaceX探讨在轨计算。",
-      "cn_cat": "行业",
-      "link": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "published": "2027-01-01T00:35:20",
-      "score": 6,
-      "keywords": [
-        "英伟达"
-      ]
-    },
-    {
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "cn_title": "周鸿祎：智能体将成网络攻防主体",
-      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-      "cn_summary": "12月29日，360集团就近期银企直联系统遭AI攻击事件举办媒体说明会，周鸿祎表示智能体将成为未来网络攻防的主体，并宣布360推出AI全自动防御体系，以应对由AI驱动的自动化攻击威胁。",
-      "cn_cat": "技术",
-      "link": "https://www.qbitai.com/2026/12/520070.html",
-      "source": "量子位",
-      "published": "2026-12-29T09:43:52",
+      "published": "2026-12-31T05:21:39",
       "score": 5,
       "keywords": [
         "智能体"
